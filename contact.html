@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <!-- ✅ CHROME SAFE VIEWPORT -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+
+  <title>Contact Us – Manchester Community</title>
+  <link rel="icon" type="image/png" href="/assets/logo/mc.png">
+
+  <!-- SEO -->
+  <meta name="description" content="Contact Manchester Community for collaborations, partnerships, and digital growth services." />
+  <meta name="keywords" content="Manchester Community, contact us, digital growth, marketing, Instagram, SEO" />
+  <meta name="author" content="Manchester Community" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <!-- ✅ GLOBAL MOBILE FIX -->
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+      .nav-link:hover {
+      color: #f51e5a !important;
+    }
+    /* NAV MENU HOVER COLOR */
+header nav a {
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: #f51e5a;
+}
+
+
+    html, body {
+      width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #000;
+    }
+
+   
+
+    /* Footer */
+    .custom-footer {
+      background-color: #111;
+      color: #fff;
+    }
+    .footer-logo { width: 120px; }
+    .footer-menu {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .footer-menu a {
+      color: #ddd;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+    .footer-menu a:hover { color: #ff9800; }
+    .insta-icon { font-size: 22px; color: #ff9800; }
+    .footer-line { border-color: rgba(255,255,255,0.2); }
+
+    @media (max-width: 768px) {
+      .footer-menu {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="shadow-md bg-white sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center py-4 px-6">
+    <img src="/assets/logo/nl.png" alt="Manchester Community Logo" class="w-14 h-14 rounded-full object-cover">
+
+    <nav class="hidden md:flex gap-6">
+      <a href="index.html" class="font-semibold ">Home</a>
+      <a href="about.html" class="font-semibold ">About</a>
+      <a href="services.html" class="font-semibold ">Services</a>
+      <a href="contact.html" class="font-semibold border-b-2 border-black pb-1">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- CONTACT SECTION -->
+<section class="py-16 px-6 text-center">
+  <h2 class="text-3xl font-bold mb-2">Contact Us</h2>
+  <p class="max-w-2xl mx-auto mt-4 text-lg text-gray-700">
+    We'd love to hear from you! Whether you have a question, want to collaborate, or just want to say hello — reach out anytime.
+  </p>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-10 max-w-6xl mx-auto">
+    
+    <!-- Address -->
+    <div class="p-8 border rounded-2xl shadow-md">
+      <i class="fa fa-map-marker text-3xl mb-4"></i>
+      <h3 class="text-xl font-semibold mb-2">Our Address</h3>
+      <p class="text-gray-700 text-sm">123 King Street, Manchester, UK<br>M1 1AE</p>
+    </div>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/919680205365?text=Hello%20bhai%2C%20mujhe%20aapki%20services%20ke%20baare%20me%20jaanna%20hai." target="_blank" class="p-8 border rounded-2xl shadow-md block">
+      <i class="fa fa-whatsapp text-3xl mb-4 text-green-600"></i>
+      <h3 class="text-xl font-semibold mb-2">WhatsApp</h3>
+      <p>+44 7700 900000</p>
+    </a>
+
+    <!-- Email -->
+    <div class="p-8 border rounded-2xl shadow-md">
+      <i class="fa fa-envelope text-3xl mb-4 text-yellow-600"></i>
+      <h3 class="text-xl font-semibold mb-2">Email Us</h3>
+      <a href="mailto:manchestercommunity1@gmail.com" class="text-blue-600 break-all">
+        manchestercommunity1@gmail.com
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="bg-gray-100 py-16 px-6">
+  <div class="max-w-3xl mx-auto text-center">
+    <h3 class="text-2xl font-bold mb-2">Send Us a Message</h3>
+
+    <form action="send_message.php" method="POST" class="bg-white p-8 rounded-2xl shadow-lg text-left">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+        <input type="text" name="name" placeholder="Your Name" required class="border p-3 rounded-md w-full">
+        <input type="email" name="email" placeholder="Your Email" required class="border p-3 rounded-md w-full">
+      </div>
+
+      <textarea name="message" rows="4" placeholder="Your Message" required class="border p-3 rounded-md w-full"></textarea>
+
+      <button type="submit" class="mt-6 w-full bg-black text-white py-3 rounded-md font-semibold">
+        Send Message
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<!-- FOOTER --> <footer class="custom-footer mt-10"> <div class="max-w-7xl mx-auto px-6 py-6"> <div class="flex flex-col md:flex-row items-center justify-between gap-6"> <!-- Logo --> <img src="/assets/logo/mc.png" alt="Logo" class="footer-logo"> <!-- Menu --> <ul class="footer-menu"> <li><a href="index.html">Home</a></li> <li><a href="about.html">About</a></li> <li><a href="services.html">Services</a></li> <li><a href="contact.html">Contact</a></li> </ul> <!-- Instagram --> <a href="https://www.instagram.com/manchester.community" target="_blank" class="insta-icon"> <i class="fa fa-instagram" style="font-size:48px;color:red"></i> </a> </div> <hr class="footer-line my-4"> <div class="text-center footer-bottom"> <p class="text-sm mb-0">Created by <a href="https://www.instagram.com/code.with.anki" target="_blank"> <i class="fab fa-instagram"></i> code.with.anki </a> </p> </div> </div> </footer>
+
+</body>
+</html>
